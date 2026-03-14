@@ -1,0 +1,40 @@
+.container{
+    background-color: blue;
+    height: 50vh;
+    border-radius: 500px;
+    width: 50vw;
+    border:solid;
+    border-color: red;
+    border-width: 12px;
+}
+
+.minute{
+    background-color: #ffffff;
+    padding: 5px;
+    border-radius: 20px;
+    border: solid;
+    border-color: aqua;
+
+}
+
+.timealabel{
+    color: #ffffff;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 22px;
+    font-weight: bold;
+}
+.timer{
+    padding-top: 100px;
+}
+.seconds{
+    background-color: #ffffff;
+    padding: 5px;
+    border-radius: 20px;
+    color: red;
+    border: solid;
+    border-color: aqua;
+}
+.button{
+    padding-top: 15px;
+    text-align: center;
+}
